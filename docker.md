@@ -1,6 +1,62 @@
 # container
 ## Jenkins
+マスター/スレーブ構成のJenkinsをローカル環境にdocker-composeで構築する
+
 [docker-composeでのJenkins構築](https://qiita.com/KWS_0901/items/34d09b472bea9f5227a7)
+
+[Jenkins 最新情報](https://hub.docker.com/_/jenkins?tab=tags&page=1&ordering=last_updated)
+
+### マスターコンテナの作成
+docker-compose.ymlファイルを用意する
+
+`~/docker/docker-jenkins$ vi docker-compose.yml`
+
+jenkins_homeディレクトリの作成と権限変更
+
+`~/docker/docker-jenkins$ mkdir jenkins_home`
+
+`~/docker/docker-jenkins$ sudo chown -R 1000:1000 jenkins_home`
+
+マスターコンテナの起動
+
+`~/docker/docker-jenkins$ docker-compose up -d`
+
+コンテナIDを確認し、マスターコンテナに入る
+
+`$ sudo docker ps`
+
+`$ sudo docker exec -it <コンテナID> /bin/bash`
+
+管理者パスワードを取得
+
+`$ cat /var/jenkins_home/secrets/initialAdminPassword`
+
+45550eb526dc4682a5529a7d2488ccff
+
+jenkins_home/.ssh/にSSH認証キーを作成する
+
+`$ ssh-keygen -t rsa -C ""`
+
+マスターコンテナを停止する
+
+`(jenkinsのdocker内)$ exit`
+
+`$ sudo docker-compose stop`
+
+### スレーブコンテナの作成
+
+スレーブコンテナ用のDockerFileを作成し、docker-compose.ymlと同一のフォルダに格納する
+
+`~/docker/docker-jenkins$ vi DockerFile_SLAVE`
+
+docker-compose.ymlにスレーブコンテナ用のサービス設定を追加する
+
+`~/docker/docker-jenkins$ vi docker-compose.yml`
+
+コンテナを起動
+
+`~/docker/docker-jenkins$ sudo docker-compose up -d`
+
 ## knowledge
 自分のナレッジベース用にknowledgeコンテナをDockerFile/docker-composeを用いて起動する
 
