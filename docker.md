@@ -6,7 +6,8 @@
 
 # install
 ## 手順
-[Ubuntuでのdockerインストール](https://qiita.com/tkyonezu/items/0f6da57eb2d823d2611d)
+[dockerインストール(Ubuntu)](https://qiita.com/tkyonezu/items/0f6da57eb2d823d2611d)
+[dockerインストール(Ubuntu 20.04LTS)](https://qiita.com/nanbuwks/items/0ba1d13b3cd27e5c6426)
 
 アップデート
 
