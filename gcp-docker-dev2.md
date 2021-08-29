@@ -2,12 +2,18 @@
 場所 : GCP GCE
 
 # サービス
-## knowledge（ナレッジベース保管用）
+## knowledge
+目的: ナレッジベース保管用
+
 ポート: 8080
+
 アクセス方法: Web
 
-## Jenkins（CI/CD PoC環境用）
+## Jenkins
+目的: CI/CD PoC環境用
+
 ポート: 18080
+
 アクセス方法: Web
 
 # ホームディレクトリ
