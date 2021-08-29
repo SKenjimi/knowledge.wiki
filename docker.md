@@ -18,17 +18,17 @@ docker-compose.ymlを自環境向けにカスタマイズ
 
 `~/docker/docker-knowledge$ vi docker-compose.yml`
 
-PORT 8080:8080
+&nbsp;&nbsp;&nbsp; PORT 8080:8080
 
-POSTGRES_PASSWORD=*****
+&nbsp;&nbsp;&nbsp; POSTGRES_PASSWORD=*****
 
 cocker-composeから構築する
 
 `~/docker/docker-knowledge$ sudo docker-compose up -d`
 
-up : 作成と開始
+&nbsp;&nbsp;&nbsp; up : 作成と開始
 
--d : デーモン状態で起動
+&nbsp;&nbsp;&nbsp; -d : デーモン状態で起動
 
 コンテナの起動状態を確認
 
@@ -43,6 +43,6 @@ up : 作成と開始
 
 `$ sudo docker run -it --rm centos:8 /bin/bash`
 
--it : コンテナの標準入力を開く、ttyを使う
+&nbsp;&nbsp;&nbsp; -it : コンテナの標準入力を開く、ttyを使う
 
---rm : 実行完了後にコンテナを削除する
+&nbsp;&nbsp;&nbsp; --rm : 実行完了後にコンテナを削除する
