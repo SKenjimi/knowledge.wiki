@@ -19,6 +19,8 @@
 <br>
 &nbsp;&nbsp;&nbsp;└ software-properties-common
 
+**docker-compose**
+
 # 各種手順
 
 ## dockerインストール
