@@ -90,6 +90,17 @@ cocker-composeから構築する
 
 `$ docker-compose ps`
 
+## Jira/Confluence
+[Confluence](https://qiita.com/iguchikoma/items/97128b3d3bfbbe7e71a4)
+
+`$ docker volume create --name jiraVolume`
+
+`$ docker run -v jiraVolume:/var/atlassian/application-data/jira --name="jira" -d -p 8080:8080 atlassian/jira-software`
+
+`$ docker volume create --name confluenceVolume`
+
+`$ docker run -v confluenceVolume:/var/atlassian/application-data/confluence --name="confluence" -d -p 8090:8090 -p 8091:8091 atlassian/confluence-server`
+
 ## CentOS 8
 [CentOS 8のイメージダウンロード・起動](https://qiita.com/witchcraze/items/bc05f8fd90bea2dc333f)
 
